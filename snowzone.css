@@ -6,17 +6,15 @@ body {
     background-color: #eaeaea;
     color: #333333;
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
 }
 
 #wrapper {
-    width: 80%;
-    min-width: 320px;
+    width: 100%;
     max-width: 1200px;
     margin: auto;
     background-color: #d6efff;
     background-image: linear-gradient(to bottom, #ffffff, #d6efff);
-    border: 1px solid #173b63;
-    box-shadow: 3px 3px 3px #333333;
 }
 
 header {
@@ -44,10 +42,12 @@ header a:hover {
     color: #d6efff;
 }
 
+/* Nav */
+
 nav {
     text-align: center;
     font-weight: bold;
-    padding: 1em;
+    padding: 0;
 }
 
 nav ul {
@@ -58,11 +58,13 @@ nav ul {
 }
 
 nav li {
-    padding: 0.3em;
+    padding: 0.5em;
+    border-bottom: 1px solid #173b63;
 }
 
 nav a {
     text-decoration: none;
+    transition: color 3s ease-out;
 }
 
 nav a:link {
@@ -77,17 +79,21 @@ nav a:hover {
     color: #a52a2a;
 }
 
+/* Hero Image */
+
 #homehero {
-    height: 300px;
+    height: 150px;
     background-color: #8cc8e8;
-    background-image: url(snowzone-hero.jpg);
+    background-image: url("snowzone-hero.jpg");
     background-repeat: no-repeat;
     background-size: 100% 100%;
 }
 
+/* Main Content */
+
 main {
     background-color: #ffffff;
-    padding: 1px 20px 20px 30px;
+    padding: 1px 20px 20px 20px;
     display: block;
     overflow: auto;
 }
@@ -107,6 +113,18 @@ main ul {
     list-style-image: none;
 }
 
+main a:link {
+    color: #173b63;
+}
+
+main a:visited {
+    color: #345d85;
+}
+
+main a:hover {
+    color: #a52a2a;
+}
+
 .snowzone {
     color: #1976a3;
     font-weight: bold;
@@ -117,6 +135,8 @@ main ul {
     padding-top: 1em;
 }
 
+/* Footer */
+
 footer {
     background-color: #ffffff;
     text-align: center;
@@ -126,16 +146,57 @@ footer {
     font-family: Georgia, 'Times New Roman', serif;
 }
 
+/* Medium Display */
+
 @media (min-width: 600px) {
+
+    nav {
+        padding: 1em;
+    }
+
     nav ul {
         display: flex;
         flex-direction: row;
+        flex-wrap: nowrap;
         justify-content: space-around;
+    }
+
+    nav li {
+        border-bottom: none;
+    }
+
+    #homehero {
+        height: 250px;
+    }
+
+    .flow {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .flow section {
+        flex: 1;
+        min-width: 0;
+        margin-left: 1em;
+        margin-right: 1em;
     }
 }
 
+/* Large Display */
+
 @media (min-width: 1024px) {
+
     #wrapper {
         width: 80%;
+        border: 1px solid #173b63;
+        box-shadow: 3px 3px 3px #333333;
+    }
+
+    #homehero {
+        height: 300px;
+    }
+
+    main {
+        padding: 1px 20px 20px 30px;
     }
 }
