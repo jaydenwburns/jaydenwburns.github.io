@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta Tags -->
+    <meta name="description" content="Plan your visit to AZ Snowzone in Glendale, Arizona. Explore reservation options for indoor skiing, snowboarding, and private lessons.">
+    <meta name="keywords" content="Snowzone reservations, book snowboard lessons, indoor skiing, Glendale, Arizona">
+
+    <!-- Web Page Title -->
+    <title>AZ Snowzone :: Reservations</title>
+    <link rel="stylesheet" href="snowzone.css">
+</head>
+<body>
+    <div id="wrapper">
+
+        <!-- Header Area -->
+        <header>
+            <h1><a href="index.html">AZ Snowzone</a></h1>
+            <p>Indoor Ski &amp; Snowboard Park</p>
+        </header>
+
+        <!-- Navigation Area -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ourstory.html">Our Story</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="reservations.html" class="active">Reservations</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main>
+            <h2>Plan Your Snowzone Adventure</h2>
+
+            <p>
+                Ready to experience skiing and snowboarding in the
+                Arizona desert? Explore our riding programs and use
+                the demonstration reservation form below to indicate
+                your preferred activity and visit information.
+            </p>
+
+            <p>
+                Whether you are visiting for independent practice
+                or interested in a private lesson, we look forward
+                to introducing you to the Snowzone experience.
+            </p>
+
+            <div class="flow reservationflow">
+
+                <!-- Reservation Form -->
+                <section class="reservationsection">
+                    <h3>Reservation Information</h3>
+
+                    <p>
+                        Required fields are marked with an asterisk (*).
+                    </p>
+
+            <form method="post" action="#" onsubmit="alert('Reservation Confirmed!'); this.reset(); return false;">
+                        <label for="myFName">* First Name:</label>
+                        <input type="text" name="myFName"
+                               id="myFName" required>
+
+                        <label for="myLName">* Last Name:</label>
+                        <input type="text" name="myLName"
+                               id="myLName" required>
+
+                        <label for="myEmail">* E-mail:</label>
+                        <input type="email" name="myEmail"
+                               id="myEmail" required>
+
+                        <label for="myPhone">Phone:</label>
+                        <input type="tel" name="myPhone"
+                               id="myPhone">
+
+                        <label for="myDate">* Preferred Date:</label>
+                        <input type="date" name="myDate"
+                               id="myDate" required>
+
+                        <label for="myProgram">* Program:</label>
+                        <select name="myProgram" id="myProgram" required>
+                            <option value="">Select a Program</option>
+                            <option value="dropin">Drop-In Riding</option>
+                            <option value="private">Private Lesson</option>
+                            <option value="camp">Kids Camp Inquiry</option>
+                        </select>
+
+                        <label for="myParticipants">* Participants:</label>
+                        <input type="number" name="myParticipants"
+                               id="myParticipants" min="1" required>
+
+                        <label for="myExperience">Experience Level:</label>
+                        <select name="myExperience" id="myExperience">
+                            <option value="">Select Experience</option>
+                            <option value="firsttime">First Time</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+
+                        <label for="myRental">Equipment Rental:</label>
+                        <select name="myRental" id="myRental">
+                            <option value="no">No</option>
+                            <option value="yes">Yes</option>
+                            <option value="unsure">Not Sure</option>
+                        </select>
+
+                        <label for="myComments">Comments:</label>
+                        <textarea name="myComments" id="myComments"
+                                  rows="5" cols="30"></textarea>
+
+                        <input type="submit" value="Submit Reservation">
+
+                    </form>
+
+                </section>
+
+            </div>
+
+            <div id="contact">
+                <span class="snowzone">AZ Snowzone</span><br>
+                Glendale, Arizona<br>
+                <a href="mailto:jburns@azsnowzone.com">Contact Us</a>
+            </div>
+        </main>
+
+        <!-- Footer Area -->
+        <footer>
+            <img src="snowzone logo.png"
+                 alt="AZ Snowzone logo" class="footerlogo">
+
+            <p>AZ Snowzone | Glendale, Arizona</p>
+
+            <a href="mailto:jburns@azsnowzone.com">Contact Us</a>
+        </footer>
+
+    </div>
+</body>
+</html>
